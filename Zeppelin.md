@@ -1,5 +1,5 @@
 # Zeppelin
-최근 수정 시각: 2017-05-30 19:42:04+0900
+최근 수정 시각: 2017-05-30 19:46:00+0900
 
 ### 목차
 1. 개요
@@ -27,5 +27,7 @@
 * 새로운 repository (named "105B") 생성
 * "105B" 에 zeppelin fork 시도, 실패 (add 문제 생김)
 * 팀에서 17-1-SKKU-OSS/zeppelin 미러링
+* wiki page 생성
 ## 4.2. 2017년 5월 30일
-* wiki 
+* zeppelin 설치
+* wiki 목차 생성
