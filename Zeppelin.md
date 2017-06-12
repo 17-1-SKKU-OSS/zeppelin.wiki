@@ -1,5 +1,5 @@
 # Zeppelin
-최근 수정 시각: 2017-06-12 23:57:36+0900
+최근 수정 시각: 2017-06-12 23:58:13+0900
 
 ### 목차
 1. 개요
@@ -12,7 +12,7 @@
 5. 정적 페이지  
 
 ## 1. 개요
-![Test](https://cdn-images-1.medium.com/max/1000/1*bJigZtBnodqs4vw8QbezEA.png)
+![Zeppelin](https://cdn-images-1.medium.com/max/1000/1*bJigZtBnodqs4vw8QbezEA.png)
 
 Apache Software Foundation에서 진행하고 있는 오픈소스 프로젝트인 Zeppelin에 학부생 수준으로 기여함을 목적으로 하는 오픈소스 프로젝트.
 
