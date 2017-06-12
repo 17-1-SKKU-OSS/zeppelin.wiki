@@ -1,5 +1,5 @@
 # Zeppelin
-최근 수정 시각: 2017-06-12 23:55:15+0900
+최근 수정 시각: 2017-06-12 23:57:36+0900
 
 ### 목차
 1. 개요
@@ -12,6 +12,8 @@
 5. 정적 페이지  
 
 ## 1. 개요
+![Test](https://cdn-images-1.medium.com/max/1000/1*bJigZtBnodqs4vw8QbezEA.png)
+
 Apache Software Foundation에서 진행하고 있는 오픈소스 프로젝트인 Zeppelin에 학부생 수준으로 기여함을 목적으로 하는 오픈소스 프로젝트.
 
 Apache Zeppelin은 Spark를 통한 데이터 분석의 불편함을 Web 기반의 notebook을 통해서 해결해보고자 만들어진 프로젝트이다. Web 기반 Notebook 스타일 환경이란 Web에 워드프로세서 처럼 아무거나 입력 가능한 하얀 화면이 뜨고 여기에 코드를 작성-실행-결과확인-코드수정을 반복하면서 원하는 결과를 만들어 낼 수 있는 작업환경을 말한다.
