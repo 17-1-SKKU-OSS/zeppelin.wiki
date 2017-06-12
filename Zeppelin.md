@@ -1,16 +1,19 @@
 # Zeppelin
-최근 수정 시각: 2017-06-13 00:19:34+0900
+최근 수정 시각: 2017-06-13 03:31:38+0900
 
 ### 목차
 1. 개요
 2. 특징
 3. 멤버 
-4. 진행  
+4. 작업 내역  
 4.1. 2017년 5월 16일  
 4.2. 2017년 5월 30일  
 4.3. 2017년 6월 12일
 5. Zeppelin 설치 사례  
 5.1. 실패 사례  
+5.1.1.  
+5.1.2.  
+5.1.3.  
 5.2. 성공 사례  
 6. 외부 링크  
 
@@ -41,11 +44,11 @@ Zeppelin의 특징을 요약하자면 다음과 같다.
 
 ## 3. 멤버
 * 구본우(조장): 정적 페이지 개설, Zeppelin java code 분석
-* 이승원: wiki 편집, ppt 작성, Zeppelin python code 분석 도움
-* 김진우: Zeppelin 테스트, Zeppelin python code 분석
+* 이승원: wiki 편집, Zeppelin python code 분석
+* 김진우: Zeppelin 테스트, ppt 작성, Zeppelin python code 분석
 
-## 4. 진행
-지금까지의 진행 내역을 날짜별로 기록한 부분이다.
+## 4. 작업 내역
+지금까지의 작업 내역을 날짜별로 기록한 부분이다.
 ## 4.1. 2017년 5월 16일
 * 새로운 repository (named "105") 생성
 * "105" 에 Zeppelin fork 시도, 실패 (fetch 부재)
@@ -61,9 +64,70 @@ Zeppelin의 특징을 요약하자면 다음과 같다.
 * python으로 Zeppelin 튜토리얼 진행
 
 ## 5. Zeppelin 설치 사례
-Zeppelin 설치 사례를 설명하는 부분이다.
+Zeppelin 설치를 실패한 사례와 성공한 사례를 설명하는 부분이다.
 ## 5.1. 실패 사례
+## 5.1.1.
+1. 파일 다운로드 후 압축 해제 (성공)
+2. 환경 설정 SPARK_HOME, PYTHONPATH, PYSPARK_PYTHON 설정 제플린 포트 변경 (이 과정을 위해, spark 설치(일단? 성공))
+3. 실행 “bin/zeppelin-daemon.sh => 실패 ERROR
+## 5.1.2.
+1. 파일 다운로드 후 압축 해제
+2. bin 디렉토리 내에 있는 zeppelin.cmd 실행
+
+    `./zeppelin.cmd: line 1: @echo: command not found ./zeppelin.cmd: line 3: syntax error near unexpected token ('`
+
+    `./zeppelin.cmd: line 3: REM Licensed to the Apache Software Foundation (ASF) under one or more’`
+## 5.1.3.
+1. maven 설치, jdk 설치 후 PATH 설정(이 부분도 상당히 복잡했으나 설명은 생략)
+2. 소스 받기
+
+    `$ git clone https://github.com/apache/incubator-zeppelin`
+3. PATH 등록
+
+    `$ export ZEPPELIN_HOME={Zeppelin Directory}`
+
+    `$ export PATH=$ZEPPELIN_HOME/sbin:$PATH`
+4. Maven POM 변경
+
+    `$ vi $ZEPPELIN_HOME/spark/pom.xml`
+5. Config 변경
+
+    `$ mv $ZEPPELIN_HOME/conf/zeppelin-env.sh.template $ZEPPELIN_HOME/conf/zeppelin-env.sh`
+
+    `$ mv $ZEPPELIN_HOME/conf/zeppelin-site.xml.template $ZEPPELIN_HOME/conf/zeppelin-site.xml`
+6. Zeppelin-env.sh 변경
+
+    `Export SPARK_HOME=/home/logvadmin/spark-1.5.2-bin-hadoop2.7`
+7. Zeppelin 실행 shell 기동
+
+    `$ ZEPPELIN_HOME/bin/zeppelin-daemon.sh start`
+
+ERROR 경로 에러…
 ## 5.2. 성공 사례
+1. homebrew를 이용해 scala 설치
+
+    `$ brew install scala`
+2. 환경변수 저장
+
+    `$ export SCALA_HOME=/usr/local/bin/scala`
+
+    `$ export PATH=$PATH:$SCALA_HOME/bin`
+3. homebrew를 이용한 spark 설치
+
+    `$ brew install apache-spark`
+4. 설치 확인 spark-shell (경로 오류로 실패, 하지만 설치되었을 거라 믿고 다음 진행)
+5. homebrew를 이용해 Zeppelin 설치
+
+    `$ brew install apache-zeppelin`
+6. Zeppelin 실행
+
+    `$ /usr/local/Cellar/apache-zeppelin/0.7.1/bin/zeppelin-daemon.sh start`
+
+    `Log dir doesn’t exist, create /usr/local/Cellar/apache-zeppelin/0.7.1/libexec/logs`
+
+    `Pid dir doesn’t exist, create /usr/local/Cellar/apache-zeppelin/0.7.1/libexec/run`
+
+    `Zeppelin start                                             [  OK  ]`
 
 ## 6. 외부 링크
 [정적 페이지](https://17-1-skku-oss.github.io/105B/)
