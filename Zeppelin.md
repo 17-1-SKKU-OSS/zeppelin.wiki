@@ -1,5 +1,5 @@
 # Zeppelin
-최근 수정 시각: 2017-06-12 23:58:13+0900
+최근 수정 시각: 2017-06-13 00:16:13+0900
 
 ### 목차
 1. 개요
@@ -8,8 +8,11 @@
 4. 진행  
 4.1. 2017년 5월 16일  
 4.2. 2017년 5월 30일  
-4.3. 2017년 6월 12일  
-5. 정적 페이지  
+4.3. 2017년 6월 12일
+5. Zeppelin 설치 사례
+5.1. 실패 사례  
+5.2. 성공 사례  
+6. 외부 링크  
 
 ## 1. 개요
 ![Zeppelin](https://cdn-images-1.medium.com/max/1000/1*bJigZtBnodqs4vw8QbezEA.png)
@@ -41,7 +44,8 @@ Zeppelin의 특징을 요약하자면 다음과 같다.
 * 이승원: wiki 편집, ppt 작성, Zeppelin python code 분석 도움
 * 김진우: Zeppelin 테스트, Zeppelin python code 분석
 
-## 4. 작업 내역
+## 4. 진행
+지금까지의 진행 내역을 날짜별로 기록한 부분이다.
 ## 4.1. 2017년 5월 16일
 * 새로운 repository (named "105") 생성
 * "105" 에 Zeppelin fork 시도, 실패 (fetch 부재)
@@ -50,11 +54,18 @@ Zeppelin의 특징을 요약하자면 다음과 같다.
 * 팀에서 17-1-SKKU-OSS/zeppelin 미러링
 * wiki page 생성
 ## 4.2. 2017년 5월 30일
-* Zeppelin 설치 시도
+* Zeppelin 설치 시도, 실패
 * wiki 목차 생성
 ## 4.3. 2017년 6월 12일
 * Zeppelin 설치 성공
 * python으로 Zeppelin 튜토리얼 진행
 
-## 5. 정적 페이지
-[17-1-SKKU-OSS Team 105B](https://17-1-skku-oss.github.io/105B/)
+## 5. Zeppelin 설치 사례
+Zeppelin 설치 사례를 설명하는 부분이다.
+## 5.1. 실패 사례
+## 5.2. 성공 사례
+
+## 6. 외부 링크
+[정적 페이지](https://17-1-skku-oss.github.io/105B/)
+
+본 프로젝트를 설명하는 정적 페이지이며 Wordpress를 기반으로 한다.
